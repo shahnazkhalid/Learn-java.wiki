@@ -117,9 +117,11 @@
  **Finalized method():**
                            If we have created any object without any object without new 
                           you can finalized method to perform processing .
+
   **gc method():**
                    Garbage collection is performed by a deamon thread called garbage collector.
                    this thread calls the finalize method before object is garbage collected.
+
 
  **Example of run time garbage collector**
 
