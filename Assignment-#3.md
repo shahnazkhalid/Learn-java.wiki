@@ -4,7 +4,7 @@
         A scanner breaks its input into token using a delimiter pattern which by default with spaces.
         The resulting token may then be converted into values of different types using the various next method.
 
-     ****  Example:****
+      **Example:**
 
       Scanner cs=new Scanner(system.in);
       int i=sc nextInt();
@@ -114,14 +114,14 @@
    * gc method()
 
 
-****** Finalized method():******
+ **Finalized method():**
                            If we have created any object without any object without new 
                           you can finalized method to perform processing .
-  ******gc method():******
+  **gc method():**
                    Garbage collection is performed by a deamon thread called garbage collector.
                    this thread calls the finalize method before object is garbage collected.
 
-****** Example of run time garbage collector:******
+ **Example of run time garbage collector**
 
       public class TestGarbage1{
 
