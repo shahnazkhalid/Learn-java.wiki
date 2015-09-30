@@ -1,8 +1,10 @@
-   **## # Java.util.scanner:**
+    Java.util.scanner:
         A simple text Scanner which can prase primitive type and string using regular expression.
         A scanner breaks its input into token using a delimiter pattern which by default with spaces.
         The resulting token may then be converted into values of different types using the various next method.
-        Example: 
+
+        **Example:** 
+
       Scanner cs=new Scanner(system.in);
       int i=sc nextInt();
   **## # Methods of Scanner class:**
