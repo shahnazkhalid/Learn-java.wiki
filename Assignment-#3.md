@@ -83,14 +83,14 @@
    ****Public void init():****
                              It is used to initialize the applet . it invoked only once.
 
-  **** Public void start():**** 
+  **Public void start():** 
                            It is used to invoked the after the init() method or browser is
                            maximized. It is used to start applet.
 
   **Public void stop():**
                          It is used to stop the applet and minimized the browser.
 
-  ** public void destroy():**
+   **public void destroy():**
                             It is used to destroy the applet. it is invoked the only once.
 
   **Garbage collector :** 
