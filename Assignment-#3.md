@@ -87,13 +87,13 @@
                            It is used to invoked the after the init() method or browser is
                            maximized. It is used to start applet.
 
-  ****Public void stop():****
+  **Public void stop():**
                          It is used to stop the applet and minimized the browser.
 
-  **** public void destroy():****
+  ** public void destroy():**
                             It is used to destroy the applet. it is invoked the only once.
 
-  ****** Garbage collector : ******
+  **Garbage collector :** 
                         In java garbage collector means unreferenced object. Garbage collection is 
                       way to destroy the unused object.It is make the java memory efficient because 
                        garbage collector remove the unreferenced object from heap memory.
@@ -107,7 +107,7 @@
 
     3 By annonymous object etc.
 
-****** RUN time Methods for cleanup the memory:******
+  **RUN time Methods for cleanup the memory:**
 
    *  finalized method ()
 
