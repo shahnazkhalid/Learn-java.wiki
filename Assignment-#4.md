@@ -47,7 +47,7 @@ public static void main(String args[]){
  
 }  
 
-******  Interfaces class in java:- ******
+  ******Interfaces class in java:- ******
 
     The interface keyword is used to declare an interface.
 
