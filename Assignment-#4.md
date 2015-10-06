@@ -1,28 +1,28 @@
 ******Abstract Class in java:-******
                    
-                Abstraction is a process of hiding the implementation details and showing
+       Abstraction is a process of hiding the implementation details and showing
 
-               only functionality to the user.
+        only functionality to the user.
 
-              Another way, it shows only important things to the user and hides the internal details
+        Another way, it shows only important things to the user and hides the internal details
 
-              for example sending sms, you just type the text and send the message. 
+       for example sending sms, you just type the text and send the message. 
 
-               You don't know the internal processing about the message delivery.
+       You don't know the internal processing about the message delivery.
 
-           Abstraction lets you focus on what the object does instead of how it does it.
+       Abstraction lets you focus on what the object does instead of how it does it.
 
-           A class that is declared as abstract is known as abstract class. 
+      A class that is declared as abstract is known as abstract class. 
 
-          It needs to be extended and its method implemented. It cannot be instantiated.
+      It needs to be extended and its method implemented. It cannot be instantiated.
 
 ******abstract method:-******
 
-             A method that is declared as abstract and does not have implementation is known as abstract method.
+     A method that is declared as abstract and does not have implementation is known as abstract method.
 
 ******Example of abstract class that has abstract method:-******
 
-       In this example, Bike the abstract class that contains only one abstract method run.
+   In this example, Bike the abstract class that contains only one abstract method run.
  
        It implementation is provided by the Honda class.
 
@@ -69,13 +69,13 @@ public static void main(String args[]){
 
       All of the methods in an interface are abstract.
 
-       An interface cannot contain instance fields. 
+      An interface cannot contain instance fields. 
 
-       The only fields that can appear in an interface must be declared both static and final.
+     The only fields that can appear in an interface must be declared both static and final.
 
      An interface is not extended by a class; it is implemented by a class.
 
-      An interface can extend multiple interfaces.
+     An interface can extend multiple interfaces.
 
 ******Simple example of Java interface:-******
 
