@@ -61,7 +61,7 @@ public static void main(String args[]){
 
    all the methods of the interface need to be defined in the class.
 
- **  However, an interface is different from a class in several ways, including:-**
+  ****** However, an interface is different from a class in several ways, including:-******
 
       You cannot instantiate an interface.
 
