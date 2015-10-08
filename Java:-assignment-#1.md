@@ -1,10 +1,10 @@
-  # ** Q#1: What is Object In java?**
+  # **Q#1: What is Object In java?**
 
   Ans: In java Object is a collection of data and functions. Object may represent a person
  
 ,thing or place in real world.In OOP ,data and all possible functions on data are group together.
    
-**Example: **
+**Example:**
    
         person can be an example of an object .it has some properties and characteristics 
 
