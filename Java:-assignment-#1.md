@@ -27,7 +27,7 @@
         * Talk 
 
         *  Eat 
-   # **  Q#2: What is class?**
+    ** Q#2: What is class?**
 
      Ans: A class is used to define the characteristics of objects. It is used as model
  
@@ -46,7 +46,7 @@
 
     behaviour of an object.
 
- **  class contain three types of variable.**
+ ** class contain three types of variable.**
 
       1.  instance variable. 
  
@@ -54,7 +54,7 @@
 
       3. local variable 
       
-   ** Instance variable in Java:**
+    **Instance variable in Java:**
 
        A variable that is created inside the class but outside the method,
 
@@ -64,7 +64,7 @@
 
 That is why, it is known as instance variable.
 
-  ** Static variable:** 
+ ** Static variable:**
 
         The static variables is class level variables.With the class level variables we 
 
@@ -76,7 +76,7 @@ That is why, it is known as instance variable.
   
          body.its variable scope just in method level .when method is destroy these variables are also destroy.
 
- ** Example:**
+ **Example:**
   
       class Student {
 
@@ -87,26 +87,36 @@ That is why, it is known as instance variable.
     void insert record()
 
 {
-    .
-    .
-    .
+   
+ .
+
+ .
+
+ .
+
 }
 
     void Fee record()
 
 {
-   .
-   .
-   .
+ 
+.
+   
+.
+   
+.
+
 }
 
     void std_issue_book record ()
 
   {
 
-     .
-     .
-     .
+ .
+
+ .
+
+ .
 
 }
 
