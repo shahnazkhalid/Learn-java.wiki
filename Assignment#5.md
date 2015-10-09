@@ -1,9 +1,9 @@
 
 # # # What is immute able object?
 
- immutable object is an object whose state cannot be modified after it is created.
+immutable object is an object whose state cannot be modified after it is created.
 
- This is in contrast to a mutable object, which can be modified after it is created. 
+This is in contrast to a mutable object, which can be modified after it is created. 
 
 Strings and other concrete objects are typically expressed as immutable objects to
  
@@ -38,7 +38,8 @@ none of the String class's methods ever affect the data that a String object con
 it immutable.
 
  **keyword final:**
- is used in implementing immutable primitive types and object references,[3] but it cannot, 
+
+is used in implementing immutable primitive types and object references,but it cannot, 
 
 by itself, make the objects themselves immutable. See below examples:
 
