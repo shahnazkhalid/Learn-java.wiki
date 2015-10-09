@@ -13,7 +13,7 @@ are also useful because they are inherently thread-safe.Other benefits are that 
 
  to understand and reason about and offer higher security than mutable objects.
 
-A classic example of an immutable object is an instance of the Java String class:
+**A classic example of an immutable object is an instance of the Java String class:**
 
 String s = "ABC";
 
@@ -37,7 +37,7 @@ none of the String class's methods ever affect the data that a String object con
  
 it immutable.
 
-the keyword final:
+ **keyword final:**
  is used in implementing immutable primitive types and object references,[3] but it cannot, 
 
 by itself, make the objects themselves immutable. See below examples:
@@ -56,7 +56,7 @@ j = 43; // does not compile. j is final so can't be reassigned
 
 Reference types cannot be made immutable just by using the final keyword. final only prevents reassignment.
 
-What is muteable object?
+**What is muteable object?**
 
  mutable object - an object that is liable to change.Mutable classes like StringBuffer
 
@@ -70,7 +70,9 @@ int b,c;
 
 c=b=a;
 public static void main(string[]args);
+
 {
+
 System.out.println(a,+b,+c);
 
 }
