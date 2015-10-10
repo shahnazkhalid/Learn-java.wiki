@@ -63,27 +63,59 @@ Reference types cannot be made immutable just by using the final keyword. final 
 
  or your own custom. It can be change in another thread. 
 
-Example:
+**What is String class in java?**
+
+Ans:Strings, which are widely used in Java programming, are a sequence of characters. 
+
+In the Java programming language, strings are objects. string are enclosed in double qoutes ""; 
+
+The Java platform provides the String class to create and manipulate strings.
+
+Creating Strings:
+
+The most direct way to create a string is to write:
+
+String greeting = "Hello world!";
  
-int a=2;
+**Methods of string class:**
 
-int b,c;
+**Int length():**
 
-c=b=a;
-public static void main(string[]args);
+Returns the length of this string.
 
-{
+**str2.concat(st1):**
+This returns a new string that is string1 with string2 added to it at the end.
 
-System.out.println(a,+b,+c);
+ You can also use the concat() method with string literals,
 
-}
+**String trim():**
+
+Returns a copy of the string, with leading and trailing whitespace omitted.
+
+**String toLowerCase():**
+
+Converts all of the characters in this String to lower case using the rules of the default locale.
+
+**String toString():**
+
+This object (which is already a string!) is itself returned.
+
+**String replace(char oldChar, char newChar):**
+
+Returns a new string resulting from replacing all occurrences of oldChar in this string with newChar.
+
+**char charAt(int index):**
+
+Returns the character at the specified index.
+
+**boolean startsWith(String prefix):**
+
+Tests if this string starts with the specified prefix.
 
 
+**int indexOf(String str, int fromIndex):**
 
-
-
-
-
+Returns the index within this string of the first occurrence of the specified substring, starting at the specified index.
 
 
 
