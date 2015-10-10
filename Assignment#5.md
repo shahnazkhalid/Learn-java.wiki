@@ -96,6 +96,11 @@ Returns a copy of the string, with leading and trailing whitespace omitted.
 
 Converts all of the characters in this String to lower case using the rules of the default locale.
 
+**string toupperCase():**
+
+Converts all of the characters in this String to upper case using the rules of the default locale.
+
+
 **String toString():**
 
 This object (which is already a string!) is itself returned.
@@ -111,6 +116,10 @@ Returns the character at the specified index.
 **boolean startsWith(String prefix):**
 
 Tests if this string starts with the specified prefix.
+
+**boolean endsWith(String prefix):**
+
+Tests if this string ends with the specified prefix.
 
 
 **int indexOf(String str, int fromIndex):**
